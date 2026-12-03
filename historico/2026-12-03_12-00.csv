@@ -1,0 +1,8 @@
+﻿PAINEL DE STATUS DA FROTA;;;;;;;;
+Cavalo;Prancha;Motorista;Localização;Destino;Status;Km rodado;Cliente;Observação
+CVM-001;PB-001;Fabio Vicente;Santos/SP;Pouso Alegre/MG;Carregado;3km;XCMG;Aguardando descongestionar o porto para seguir viagem
+CVM-002;PB-002;Edmilson Jose;Santos/SP;Pouso Alegre/MG;Carregado;2km;XCMG;Aguardando descongestionar o porto para seguir viagem
+CVM-003;PB-003;Clécio Joaquim;Santos/SP;Pouso Alegre/MG;Carregado;2km;XCMG;Aguardando descongestionar o porto para seguir viagem
+CVM-004;PB-004;Manoel Nilo;Santos/SP;Pouso Alegre/MG;Carregado;2km;XCMG;Aguardando descongestionar o porto para seguir viagem
+CVM-005;PB-005;Danilo Almeida;Limeira/SP;;Manutenção;0km;;Realizando troca do diferencial quebrado
+CVM-006;PB-006;Josevaldo Conceição;Santos/SP;Pouso Alegre/MG;Carregado;1km;XCMG;Aguardando descongestionar o porto para seguir viagem
