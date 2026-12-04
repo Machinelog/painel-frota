@@ -1,0 +1,8 @@
+﻿PAINEL DE STATUS DA FROTA;;;;;;;;
+Cavalo;Prancha;Motorista;Localização;Destino;Status;Km rodado;Cliente;Observação
+CVM-001;PB-001;Fabio Vicente;Bragança Paulista/SP;Pouso Alegre/MG;Carregado;100km;XCMG;115km do destino
+CVM-002;PB-002;Edmilson Jose;Extrema/MG;Pouso Alegre/MG;Carregado;123km;XCMG;95km do destino
+CVM-003;PB-003;Clécio Joaquim;Bragança Paulista/SP;Pouso Alegre/MG;Carregado;101km;XCMG;115km do destino
+CVM-004;PB-004;Manoel Nilo;Extrema/MG;Pouso Alegre/MG;Carregado;130km;XCMG;95km do destino
+CVM-005;PB-005;Danilo Almeida;Indaiatuba/SP;;Ag. Carregar;50km;;Carega na Vrental hoje
+CVM-006;PB-006;Josevaldo Conceição;Bragança Paulista/SP;Pouso Alegre/MG;Carregado;100km;XCMG;115km do destino
